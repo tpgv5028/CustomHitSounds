@@ -1,0 +1,51 @@
+{
+  "_QPVersion": "1.1.0",
+  "name": "${mod_name}",
+  "id": "${mod_id}",
+  "modloader": "Scotland2",
+  "author": "Custom Hit Sounds",
+  "version": "${version}",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.45.3_30054",
+  "description": "Replace the block hit sound with built-in or imported OGG sounds.",
+  "dependencies": [],
+  "modFiles": [
+    "${binary}"
+  ],
+  "lateModFiles": [],
+  "libraryFiles": [],
+  "fileCopies": [
+    {
+      "name": "01_soft_click.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/01_soft_click.ogg"
+    },
+    {
+      "name": "02_digital_laser.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/02_digital_laser.ogg"
+    },
+    {
+      "name": "03_metallic_impact.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/03_metallic_impact.ogg"
+    },
+    {
+      "name": "04_electronic_pop.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/04_electronic_pop.ogg"
+    },
+    {
+      "name": "05_arcade_hit.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/05_arcade_hit.ogg"
+    },
+    {
+      "name": "06_energy_burst.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/06_energy_burst.ogg"
+    },
+    {
+      "name": "07_robo_click.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/07_robo_click.ogg"
+    },
+    {
+      "name": "08_deep_impact.ogg",
+      "destination": "/sdcard/ModData/com.beatgames.beatsaber/Mods/CustomHitSounds/BuiltIn/08_deep_impact.ogg"
+    }
+  ]
+}
