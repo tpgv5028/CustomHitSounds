@@ -1,0 +1,26 @@
+name: Build qmod
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: sudo apt-get update && sudo apt-get install -y ninja-build ffmpeg python3-numpy
+      - name: Host tests
+        run: bash tests/run_tests.sh
+      - name: Restore dependencies and NDK
+        uses: Fernthedev/qpm-action@v1
+        with:
+          workflow_token: ${{ secrets.GITHUB_TOKEN }}
+          restore: true
+          cache: true
+      - name: Build qmod
+        run: qpm qmod zip
+      - name: Check qmod
+        run: python3 scripts/check_qmod.py CustomHitSounds.qmod
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CustomHitSounds-qmod
+          path: CustomHitSounds.qmod
+          if-no-files-found: error
