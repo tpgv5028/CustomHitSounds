@@ -4,9 +4,9 @@
 #include <cstdio>
 #include <string>
 
-#include "BSML-Lite.hpp"
-#include "BSML/Components/Backgroundable.hpp"
-#include "BSML/MainThreadScheduler.hpp"
+#include "bsml/shared/BSML-Lite.hpp"
+#include "bsml/shared/BSML/Components/Backgroundable.hpp"
+#include "bsml/shared/BSML/MainThreadScheduler.hpp"
 #include "HMUI/CurvedTextMeshPro.hpp"
 #include "HMUI/InputFieldView.hpp"
 #include "TMPro/TextMeshProUGUI.hpp"

@@ -1,6 +1,6 @@
 #include <functional>
 
-#include "BSML.hpp"
+#include "bsml/shared/BSML.hpp"
 #include "quest/Mod.hpp"
 #include "quest/SettingsMenu.hpp"
 #include "scotland2/shared/loader.hpp"

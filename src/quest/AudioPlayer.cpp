@@ -6,7 +6,7 @@
 #include <memory>
 #include <vector>
 
-#include "BSML/MainThreadScheduler.hpp"
+#include "bsml/shared/BSML/MainThreadScheduler.hpp"
 #include "UnityEngine/AudioClip.hpp"
 #include "UnityEngine/AudioSource.hpp"
 #include "UnityEngine/AudioType.hpp"
