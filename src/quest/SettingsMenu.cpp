@@ -17,7 +17,9 @@
 #include "UnityEngine/Object.hpp"
 #include "UnityEngine/Transform.hpp"
 #include "UnityEngine/UI/Button.hpp"
+#include "UnityEngine/UI/ContentSizeFitter.hpp"
 #include "UnityEngine/UI/LayoutElement.hpp"
+#include "UnityEngine/UI/VerticalLayoutGroup.hpp"
 #include "quest/AudioPlayer.hpp"
 #include "quest/Mod.hpp"
 
@@ -266,7 +268,11 @@ namespace {
         auto layout = BSML::Lite::CreateVerticalLayoutGroup(container->get_transform());
         layout->set_spacing(0.8f);
         layout->set_childForceExpandHeight(false);
+        layout->set_childControlHeight(true);
         page = layout->get_gameObject();
+        // Grow as tall as the content. BSML only fits the width, which squashes all rows together.
+        page->GetComponent<UnityEngine::UI::ContentSizeFitter*>()->set_verticalFit(
+            UnityEngine::UI::ContentSizeFitter::FitMode::PreferredSize);
         auto background = page->AddComponent<BSML::Backgroundable*>();
         background->ApplyBackground("round-rect-panel");
         background->ApplyColor(UnityEngine::Color(0.05f, 0.02f, 0.14f, 0.92f));
